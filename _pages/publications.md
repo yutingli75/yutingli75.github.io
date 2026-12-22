@@ -7,31 +7,38 @@ redirect_from:
   - /publications.html
 ---
 
+## Book
 
-### Thesis
+Li, Yuting. 2026. [*Locative Inversion in Mandarin Chinese: An Empirical Study of Argument Alternations*](https://doi.org/10.1515/9783111729626). De Gruyter Brill.
 
-- Locative Inversion in Mandarin Chinese: an empirical study of argument alternations, Ph.D.
-- Adverbial Presupposition Triggers in Mandarin, M.A.
+## Journal article
 
+Li, Yuting. 2026. [A multivariate corpus analysis of locative inversion in Mandarin Chinese](https://doi.org/10.1515/cllt-2024-0060). *Corpus Linguistics and Linguistic Theory* 22(2), 363–412. First published online on 14 March 2025.
 
-### In the pipeline
+## Book review
 
-1. A multivariate corpus analysis of locative inversion in Mandarin Chinese. <i> Corpus Linguistics and Linguistic Theory </i>. Yuting Li. Under review.
-2. The effect of newness, definiteness, and heaviness on locative inversion in Mandarin Chinese: an acceptability judgment study. Yuting Li. In preparation.
+Li, Yuting. 2018. [Review of *Semantics for Counting and Measuring*](https://www.sinoss.net/c/2018-05-29/556980.shtml). Chinese Universities Humanities and Social Sciences Information Network. In Chinese.
 
+## Submitted manuscript
 
-### 2018
+- A gradient approach to locative inversion in Early Modern Chinese. Submitted to *Linguistics*.
 
-1. Review on <i>Semantic for counting and measuring</i>. <b> Yuting Li </b>. 2018. Chinese Univer-
-sities Humanities and Social Sciences Information Network. [(open access)](https://www.sinoss.net/c/2018-05-29/556980.shtml) (in Chinese)
+## Work in progress
 
+- Scope ambiguity in large language models: Availability, preference and internal mechanisms.
+- A benchmark of Singapore Mandarin grammatical variation for evaluating large language models.
+- Distributional approaches to the differentiation of near-synonymous adverbs.
 
-### Conference Proceedings with peer-reviewed abstracts
+## Conference presentations with peer-reviewed abstracts
 
-1. Newness, definiteness, and heaviness as determinants of locative inversion in Mandarin Chinese: an acceptability judgment study, The 12th International Conference of the European Association of Chinese Linguistics (EACL-12), University of Roma Tre, Rome, 19-20 September 2024 (to be held).
+- **June 2026** · Does locative inversion in Old Chinese serve as a diagnostic for unaccusativity? 8th International Symposium on Chinese Language and Discourse, Universidad Autónoma de Madrid.
+- **December 2024** · Predicting locative construction in Mandarin Chinese. AMLaP Asia, National University of Singapore.
+- **September 2024** · Newness, definiteness, and heaviness as determinants of locative inversion in Mandarin Chinese: An acceptability judgment study. 12th International Conference of the European Association of Chinese Linguistics, Roma Tre University, Rome.
+- **October 2023** · Newness vs. definiteness vs. heaviness: Exploring the influence of semantics and pragmatics on locative inversion. 56th International Conference on Sino-Tibetan Languages and Linguistics, Chulalongkorn University, Bangkok.
+- **June 2023** · What would probabilistic models predict: Experiments on locative inversion in Mandarin Chinese. LingCologne 2023, University of Cologne.
+- **May 2023** · The effect of newness, definiteness and heaviness on locative inversion in Mandarin Chinese: A rating study. 8th Young Linguists’ Meeting in Poznań.
 
-2. Newness vs. Definiteness vs. Heaviness: Exploring the Influence of Semantics and Pragmatics on Locative Inversion, The 56th International Conference on Sino-Tibetan Languages and Linguistics (ICSTLL), Chulalongkorn University, Bangkok, October 10, 2023.
+## Theses
 
-3. What would probabilistic models predict: Experiments on locative inversion in Mandarin Chinese, LingCologne2023: Prediction in Language, University of Cologne, Jun 16, 2023.
-
-4. The effect of newness, definiteness and heaviness on locative inversion in Mandarin Chinese: A rating study, The 8th Young Linguists' Meeting in Poznań,  (YLMP), Poznań, May 20, 2023.
+- **Ph.D., 2023** · *Locative Inversion in Mandarin Chinese: An Empirical Study of Argument Alternations*. Freie Universität Berlin.
+- **M.A., 2018** · *Adverbial Presupposition Triggers in Mandarin*. Hunan University.
